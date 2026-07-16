@@ -1,0 +1,30 @@
+body{
+    font-family: Arial sans-serif;
+    background: color #f4f4f4
+}
+
+
+form{
+    width: 400px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border: randius 10px;
+}
+
+h2{
+    text-align: center;
+
+}
+
+input, select{
+    width: 100%;
+    padding: 8px;
+    margin-top: Spx;
+    margin-bottom: 10px;
+    
+}
+button{
+    padding: 10px 15px;
+    margin-top: 10px;
+}
